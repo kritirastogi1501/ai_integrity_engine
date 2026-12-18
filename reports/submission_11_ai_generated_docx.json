@@ -1,0 +1,93 @@
+{
+  "document_id": "submission_11_ai_generated.docx",
+  "modality": "docx",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "MEDIUM",
+  "combined_score": 51.2,
+  "scores": {
+    "peer_similarity_percentage": 3.1,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 99.3
+  },
+  "peer_matches": [
+    {
+      "matched_file": "submission_01_alpha_original.pdf",
+      "matched_modality": "pdf",
+      "match_type": "paraphrase",
+      "similarity_score": 0.536,
+      "max_sentence_similarity": 0.536,
+      "lexical_overlap": 0.0,
+      "n_sentences": 1,
+      "query_passage": "Therefore, the market can be considered highly attractive.",
+      "matched_passage": "We therefore treat the segment as attractive in size, but only moderately attractive for Aurora's specific position.",
+      "query_passage_highlighted": "Therefore, the market can be considered highly attractive.",
+      "matched_passage_highlighted": "We therefore treat the segment as attractive in size, but only moderately attractive for Aurora's specific position.",
+      "shared_phrases": [],
+      "location": {
+        "query_page": 1,
+        "matched_page": 2,
+        "note_query": "query DOCX page is estimated"
+      }
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "peer_similarity_by_source": {
+    "submission_01_alpha_original.pdf": 3.1
+  },
+  "ai_evidence": {
+    "probability": 0.9931361196760284,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 283,
+      "burstiness_cv": 0.265,
+      "mattr": 0.874,
+      "llm_phrase_per_100w": 7.067,
+      "transition_start_ratio": 0.412,
+      "first_person_per_100w": 0.0,
+      "contraction_per_100w": 0.353
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 39319,
+    "page_is_estimate": true,
+    "extractor": "python-docx",
+    "n_pages": 1,
+    "duration_s": null,
+    "n_sentences": 31,
+    "n_chunks": 5
+  },
+  "explanations": "3.1% of this document's original text overlaps other submissions - main sources: submission_01_alpha_original.pdf (3.1% of this document; PDF). Match types: paraphrase. Cross-modal overlaps (document <-> video) are listed under 'multimodal_matches'. 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 99.3% (heuristic-stylometry, confidence: low; sentence-length variation 0.265; 7.067 LLM-typical phrases/100 words; 41% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk MEDIUM (combined score 51.2/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "document_id": "pitch_04_silent.mp4",
+  "modality": "video",
+  "status": "SILENT",
+  "warnings": [
+    "Audio track is silent (peak < 1% full scale); no speech to transcribe"
+  ],
+  "total_integrity_risk": "UNVERIFIABLE",
+  "combined_score": null,
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "File not analysed (SILENT): Audio track is silent (peak < 1% full scale); no speech to transcribe. Flagged for manual review; the rest of the batch was unaffected.",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

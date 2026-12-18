@@ -1,0 +1,112 @@
+{
+  "document_id": "submission_03_external_copy.pdf",
+  "modality": "pdf",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "HIGH",
+  "combined_score": 71.7,
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 70.5,
+    "ai_generated_probability": 8.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "matched_file": "vertical_integration.txt",
+      "matched_modality": "reference",
+      "match_type": "verbatim",
+      "similarity_score": 1.0,
+      "max_sentence_similarity": 1.0,
+      "lexical_overlap": 1.0,
+      "n_sentences": 5,
+      "query_passage": "Vertical integration is a strategy in which a company owns or controls several stages of its production and distribution chain instead of relying on independent suppliers and distributors. Backward integration moves the firm toward its inputs, for example a manufacturer that acquires a component supplier. Forward integration moves toward the customer, for example a producer that opens its own retail stores. Proponents argue that integration reduces transaction costs, secures supply and allows firms to capture profit at more than one stage. Critics point out that it raises capital requirements, reduces flexibility and can leave a firm locked into obsolete technology.",
+      "matched_passage": "Vertical integration is a strategy in which a company owns or controls several stages of its production and distribution chain instead of relying on independent suppliers and distributors. Backward integration moves the firm toward its inputs, for example a manufacturer that acquires a component supplier. Forward integration moves toward the customer, for example a producer that opens its own retail stores. Proponents argue that integration reduces transaction costs, secures supply and allows firms to capture profit at more than one stage. Critics point out that it raises capital requirements, reduces flexibility and can leave a firm locked into obsolete technology.",
+      "query_passage_highlighted": "**Vertical integration is a strategy in which a company owns or controls several stages of its production and distribution chain instead of relying on independent suppliers and distributors. Backward integration moves the firm toward its inputs, for example a manufacturer that acquires a component supplier. Forward integration moves toward the customer, for example a producer that opens its own retail stores. Proponents argue that integration reduces transaction costs, secures supply and allows firms to capture profit at more than one stage. Critics point out that it raises capital requirements, reduces flexibility and can leave a firm locked into obsolete technology.**",
+      "matched_passage_highlighted": "**Vertical integration is a strategy in which a company owns or controls several stages of its production and distribution chain instead of relying on independent suppliers and distributors. Backward integration moves the firm toward its inputs, for example a manufacturer that acquires a component supplier. Forward integration moves toward the customer, for example a producer that opens its own retail stores. Proponents argue that integration reduces transaction costs, secures supply and allows firms to capture profit at more than one stage. Critics point out that it raises capital requirements, reduces flexibility and can leave a firm locked into obsolete technology.**",
+      "shared_phrases": [
+        "Vertical integration is a strategy in which a company owns or controls several stages of its production and distribution chain instead of relying on independent suppliers and distributors. Backward integration moves the firm toward its inputs, for example a manufacturer that acquires a component supplier. Forward integration moves toward the customer, for example a producer that opens its own retail stores. Proponents argue that integration reduces transaction costs, secures supply and allows firms to capture profit at more than one stage. Critics point out that it raises capital requirements, reduces flexibility and can leave a firm locked into obsolete technology."
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 1
+      }
+    },
+    {
+      "matched_file": "electric_bicycle_market.txt",
+      "matched_modality": "reference",
+      "match_type": "verbatim",
+      "similarity_score": 1.0,
+      "max_sentence_similarity": 1.0,
+      "lexical_overlap": 1.0,
+      "n_sentences": 4,
+      "query_passage": "The electric bicycle market has grown rapidly in Europe over the past decade, driven by urban congestion, rising fuel costs and public subsidies for low-emission transport. Pedal-assist models, which provide motor power only while the rider is pedalling, dominate sales because they are legally treated as ordinary bicycles in most European countries up to a speed of 25 kilometres per hour. Germany, the Netherlands and France are the largest national markets. Early adopters were mostly older riders seeking easier commuting, but mountain, gravel and cargo variants have widened the customer base.",
+      "matched_passage": "The electric bicycle market has grown rapidly in Europe over the past decade, driven by urban congestion, rising fuel costs and public subsidies for low-emission transport. Pedal-assist models, which provide motor power only while the rider is pedalling, dominate sales because they are legally treated as ordinary bicycles in most European countries up to a speed of 25 kilometres per hour. Germany, the Netherlands and France are the largest national markets. Early adopters were mostly older riders seeking easier commuting, but mountain, gravel and cargo variants have widened the customer base.",
+      "query_passage_highlighted": "**The electric bicycle market has grown rapidly in Europe over the past decade, driven by urban congestion, rising fuel costs and public subsidies for low-emission transport. Pedal-assist models, which provide motor power only while the rider is pedalling, dominate sales because they are legally treated as ordinary bicycles in most European countries up to a speed of 25 kilometres per hour. Germany, the Netherlands and France are the largest national markets. Early adopters were mostly older riders seeking easier commuting, but mountain, gravel and cargo variants have widened the customer base.**",
+      "matched_passage_highlighted": "**The electric bicycle market has grown rapidly in Europe over the past decade, driven by urban congestion, rising fuel costs and public subsidies for low-emission transport. Pedal-assist models, which provide motor power only while the rider is pedalling, dominate sales because they are legally treated as ordinary bicycles in most European countries up to a speed of 25 kilometres per hour. Germany, the Netherlands and France are the largest national markets. Early adopters were mostly older riders seeking easier commuting, but mountain, gravel and cargo variants have widened the customer base.**",
+      "shared_phrases": [
+        "The electric bicycle market has grown rapidly in Europe over the past decade, driven by urban congestion, rising fuel costs and public subsidies for low-emission transport. Pedal-assist models, which provide motor power only while the rider is pedalling, dominate sales because they are legally treated as ordinary bicycles in most European countries up to a speed of 25 kilometres per hour. Germany, the Netherlands and France are the largest national markets. Early adopters were mostly older riders seeking easier commuting, but mountain, gravel and cargo variants have widened the customer base."
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 1
+      }
+    }
+  ],
+  "peer_similarity_by_source": {},
+  "ai_evidence": {
+    "probability": 0.07971848244317245,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 289,
+      "burstiness_cv": 0.328,
+      "mattr": 0.888,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 1.038,
+      "contraction_per_100w": 0.0
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 4595,
+    "extractor": "pdfplumber",
+    "header_footer_lines_removed": 4,
+    "n_pages": 2,
+    "duration_s": null,
+    "n_sentences": 27,
+    "n_chunks": 5
+  },
+  "explanations": "No passages matched any other submission above the similarity threshold. 70.5% overlaps the external reference knowledge base (electric_bicycle_market.txt, vertical_integration.txt). 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 8.0% (heuristic-stylometry, confidence: low; sentence-length variation 0.328; 0.0 LLM-typical phrases/100 words; 0% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk HIGH (combined score 71.7/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

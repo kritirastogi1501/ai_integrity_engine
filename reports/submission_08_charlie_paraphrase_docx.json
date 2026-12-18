@@ -1,0 +1,139 @@
+{
+  "document_id": "submission_08_charlie_paraphrase.docx",
+  "modality": "docx",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "HIGH",
+  "combined_score": 70.5,
+  "scores": {
+    "peer_similarity_percentage": 70.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 3.6
+  },
+  "peer_matches": [
+    {
+      "matched_file": "submission_07_charlie_original.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.559,
+      "max_sentence_similarity": 0.672,
+      "lexical_overlap": 0.119,
+      "n_sentences": 4,
+      "query_passage": "Such a build-and-source route costs around 18 million euros, chiefly for tooling and testing, and it preserves Aurora's character, which its devoted clientele cares about enormously. The biggest danger is that keen riders reject any motor as a betrayal of the marque. We would examine this through a small production run of 500 bikes offered to current customers, gathering their opinions prior to expanding. Another danger is that bigger rivals imitate the featherweight designs after the niche proves lucrative, so patents covering integrated battery tubes ought to be filed soon.",
+      "matched_passage": "This build-and-source approach requires about 18 million euros, mostly for tooling and testing. The largest risk is that enthusiasts reject any motor as a betrayal of the brand. We would test this with a limited run of 500 bikes sold to existing customers, collecting feedback before scaling. A second risk is that larger competitors copy lightweight designs once the niche proves profitable, so patents on integrated battery tubes should be filed early.",
+      "query_passage_highlighted": "Such a build-and-source route costs around **18 million euros,** chiefly **for tooling and testing,** and it preserves Aurora's character, which its devoted clientele cares about enormously. The biggest danger is that keen riders **reject any motor as a betrayal of the** marque. We would examine this through a small production **run of 500 bikes** offered to current customers, gathering their opinions prior to expanding. Another danger is that bigger rivals imitate the featherweight designs after **the niche proves** lucrative, so patents covering **integrated battery tubes** ought to be filed soon.",
+      "matched_passage_highlighted": "This build-and-source approach requires about **18 million euros,** mostly **for tooling and testing.** The largest risk is that enthusiasts **reject any motor as a betrayal of the** brand. We would test this with a limited **run of 500 bikes** sold to existing customers, collecting feedback before scaling. A second risk is that larger competitors copy lightweight designs once **the niche proves** profitable, so patents on **integrated battery tubes** should be filed early.",
+      "shared_phrases": [
+        "reject any motor as a betrayal of the",
+        "for tooling and testing,",
+        "integrated battery tubes",
+        "18 million euros,",
+        "run of 500 bikes"
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 2
+      }
+    },
+    {
+      "matched_file": "submission_07_charlie_original.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.532,
+      "max_sentence_similarity": 0.609,
+      "lexical_overlap": 0.0,
+      "n_sentences": 2,
+      "query_passage": "Aurora's buyers are passionate riders between 35 and 55 who prize handling and low weight over everything else. A lot of them say in reviews that they would accept an electric motor only when it is concealed inside the frame and barely increases mass.",
+      "matched_passage": "Aurora's customers are enthusiasts aged 35 to 55 who value ride feel and weight above all else. Many tell reviewers that they would consider a motor only if it disappeared into the frame and added little weight.",
+      "query_passage_highlighted": "Aurora's buyers are passionate riders between 35 and 55 who prize handling and low weight over everything else. A lot of them say in reviews **that they would** accept an electric motor only when it is concealed inside **the frame and** barely increases mass.",
+      "matched_passage_highlighted": "Aurora's customers are enthusiasts aged 35 to 55 who value ride feel and weight above all else. Many tell reviewers **that they would** consider a motor only if it disappeared into **the frame and** added little weight.",
+      "shared_phrases": [
+        "that they would",
+        "the frame and"
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 2
+      }
+    },
+    {
+      "matched_file": "submission_07_charlie_original.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.516,
+      "max_sentence_similarity": 0.541,
+      "lexical_overlap": 0.0,
+      "n_sentences": 2,
+      "query_passage": "Light-assist models form a modest yet quickly expanding niche, selling at top-end prices between 5,000 and 8,000 euros. Aurora's expertise in carbon fibre gives it a genuine lead, since competitors find it hard to conceal batteries within thin tubing.",
+      "matched_passage": "Lightweight assist is a small but fast-growing niche, with premium prices of 5,000 to 8,000 euros. Aurora's carbon expertise gives it a real head start here because rivals struggle to hide batteries inside slim tubes.",
+      "query_passage_highlighted": "Light-assist models form a modest yet quickly expanding niche, selling at top-end prices between 5,000 and **8,000 euros. Aurora's** expertise in carbon fibre **gives it a** genuine lead, since competitors find it hard to conceal batteries within thin tubing.",
+      "matched_passage_highlighted": "Lightweight assist is a small but fast-growing niche, with premium prices of 5,000 to **8,000 euros. Aurora's** carbon expertise **gives it a** real head start here because rivals struggle to hide batteries inside slim tubes.",
+      "shared_phrases": [
+        "8,000 euros. Aurora's",
+        "gives it a"
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 2
+      }
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "peer_similarity_by_source": {
+    "submission_07_charlie_original.docx": 70.0
+  },
+  "ai_evidence": {
+    "probability": 0.03584447243528974,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 278,
+      "burstiness_cv": 0.323,
+      "mattr": 0.897,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 1.439,
+      "contraction_per_100w": 1.439
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 39214,
+    "extractor": "python-docx",
+    "n_pages": 2,
+    "duration_s": null,
+    "n_sentences": 25,
+    "n_chunks": 4
+  },
+  "explanations": "70.0% of this document's original text overlaps other submissions - main sources: submission_07_charlie_original.docx (70.0% of this document; DOCX). Match types: paraphrase. Cross-modal overlaps (document <-> video) are listed under 'multimodal_matches'. 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 3.6% (heuristic-stylometry, confidence: low; sentence-length variation 0.323; 0.0 LLM-typical phrases/100 words; 0% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk HIGH (combined score 70.5/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "document_id": "submission_04_heavy_format_original.pdf",
+  "modality": "pdf",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "LOW",
+  "combined_score": 1.7,
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 3.5
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "peer_similarity_by_source": {},
+  "ai_evidence": {
+    "probability": 0.03462404114216551,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 261,
+      "burstiness_cv": 0.555,
+      "mattr": 0.88,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 1.533,
+      "contraction_per_100w": 0.383
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 4124,
+    "extractor": "pdfplumber",
+    "header_footer_lines_removed": 2,
+    "n_pages": 1,
+    "duration_s": null,
+    "n_sentences": 27,
+    "n_chunks": 4
+  },
+  "explanations": "No passages matched any other submission above the similarity threshold. 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 3.5% (heuristic-stylometry, confidence: low; sentence-length variation 0.555; 0.0 LLM-typical phrases/100 words; 0% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk LOW (combined score 1.7/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "document_id": "submission_02_bravo_original.pdf",
+  "modality": "pdf",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "HIGH",
+  "combined_score": 100.0,
+  "scores": {
+    "peer_similarity_percentage": 100.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 4.8
+  },
+  "peer_matches": [
+    {
+      "matched_file": "submission_09_copy_of_bravo.docx",
+      "matched_modality": "docx",
+      "match_type": "verbatim",
+      "similarity_score": 1.0,
+      "max_sentence_similarity": 1.0,
+      "lexical_overlap": 1.0,
+      "n_sentences": 13,
+      "query_passage": "Our analysis starts from the observation that e-bikes carry structurally higher gross margins than conventional bicycles, around 32 percent against 24 percent, because of the premium consumers accept for assisted riding. Demand is also less cyclical, since commuters substitute e-bikes for car trips when fuel prices rise. For these reasons we judge the segment strongly attractive, provided Aurora can reach scale quickly. Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier. Aurora's relative strength lies in its distribution network of 340 specialist dealers, which competitors selling online cannot easily replicate. Its weakness is working capital: inventory of batteries ties up cash and carries shelf-life risk. We estimate that every additional month of battery inventory costs roughly 1.1 million euros in carrying costs. We recommend acquiring a small German drive-unit specialist for between 25 and 30 million euros. Owning the motor technology secures supply, protects margins and gives Aurora an asset competitors cannot copy. The main risks are overpaying and integration delays, which we would manage through an earn-out structure that ties 30 percent of the price to delivery milestones. We project break-even in year three and a return on invested capital of 11 percent by year five.",
+      "matched_passage": "Our analysis starts from the observation that e-bikes carry structurally higher gross margins than conventional bicycles, around 32 percent against 24 percent, because of the premium consumers accept for assisted riding. Demand is also less cyclical, since commuters substitute e-bikes for car trips when fuel prices rise. For these reasons we judge the segment strongly attractive, provided Aurora can reach scale quickly. Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier. Aurora's relative strength lies in its distribution network of 340 specialist dealers, which competitors selling online cannot easily replicate. Its weakness is working capital: inventory of batteries ties up cash and carries shelf-life risk. We estimate that every additional month of battery inventory costs roughly 1.1 million euros in carrying costs. We recommend acquiring a small German drive-unit specialist for between 25 and 30 million euros. Owning the motor technology secures supply, protects margins and gives Aurora an asset competitors cannot copy. The main risks are overpaying and integration delays, which we would manage through an earn-out structure that ties 30 percent of the price to delivery milestones. We project break-even in year three and a return on invested capital of 11 percent by year five.",
+      "query_passage_highlighted": "**Our analysis starts from the observation that e-bikes carry structurally higher gross margins than conventional bicycles, around 32 percent against 24 percent, because of the premium consumers accept for assisted riding. Demand is also less cyclical, since commuters substitute e-bikes for car trips when fuel prices rise. For these reasons we judge the segment strongly attractive, provided Aurora can reach scale quickly. Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier. Aurora's relative strength lies in its distribution network of 340 specialist dealers, which competitors selling online cannot easily replicate. Its weakness is working capital: inventory of batteries ties up cash and carries shelf-life risk. We estimate that every additional month of battery inventory costs roughly 1.1 million euros in carrying costs. We recommend acquiring a small German drive-unit specialist for between 25 and 30 million euros. Owning the motor technology secures supply, protects margins and gives Aurora an asset competitors cannot copy. The main risks are overpaying and integration delays, which we would manage through an earn-out structure that ties 30 percent of the price to delivery milestones. We project break-even in year three and a return on invested capital of 11 percent by year five.**",
+      "matched_passage_highlighted": "**Our analysis starts from the observation that e-bikes carry structurally higher gross margins than conventional bicycles, around 32 percent against 24 percent, because of the premium consumers accept for assisted riding. Demand is also less cyclical, since commuters substitute e-bikes for car trips when fuel prices rise. For these reasons we judge the segment strongly attractive, provided Aurora can reach scale quickly. Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier. Aurora's relative strength lies in its distribution network of 340 specialist dealers, which competitors selling online cannot easily replicate. Its weakness is working capital: inventory of batteries ties up cash and carries shelf-life risk. We estimate that every additional month of battery inventory costs roughly 1.1 million euros in carrying costs. We recommend acquiring a small German drive-unit specialist for between 25 and 30 million euros. Owning the motor technology secures supply, protects margins and gives Aurora an asset competitors cannot copy. The main risks are overpaying and integration delays, which we would manage through an earn-out structure that ties 30 percent of the price to delivery milestones. We project break-even in year three and a return on invested capital of 11 percent by year five.**",
+      "shared_phrases": [
+        "Our analysis starts from the observation that e-bikes carry structurally higher gross margins than conventional bicycles, around 32 percent against 24 percent, because of the premium consumers accept for assisted riding. Demand is also less cyclical, since commuters substitute e-bikes for car trips when fuel prices rise. For these reasons we judge the segment strongly attractive, provided Aurora can reach scale quickly. Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier. Aurora's relative strength lies in its distribution network of 340 specialist dealers, which competitors selling online cannot easily replicate. Its weakness is working capital: inventory of batteries ties up cash and carries shelf-life risk. We estimate that every additional month of battery inventory costs roughly 1.1 million euros in carrying costs. We recommend acquiring a small German drive-unit specialist for between 25 and 30 million euros. Owning the motor technology secures supply, protects margins and gives Aurora an asset competitors cannot copy. The main risks are overpaying and integration delays, which we would manage through an earn-out structure that ties 30 percent of the price to delivery milestones. We project break-even in year three and a return on invested capital of 11 percent by year five."
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_page": 1,
+        "note": "matched DOCX page is estimated (~450 words/page; no fixed pagination)"
+      }
+    }
+  ],
+  "multimodal_matches": [
+    {
+      "matched_file": "pitch_01_reads_bravo_pdf.mp4",
+      "matched_modality": "video",
+      "match_type": "paraphrase",
+      "similarity_score": 0.683,
+      "max_sentence_similarity": 0.748,
+      "lexical_overlap": 0.39,
+      "n_sentences": 3,
+      "query_passage": "Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier.",
+      "matched_passage": "operating margins contracted by four point two percent over the third quarter because supply chain disruption raised component costs faster than aurora could just retail prices this episode shows how exposed the company used to imported drive you nuts on batteries and the bike country must therefore be paired with the source and strategy that reduces dependence on the same collision supplier",
+      "query_passage_highlighted": "**Operating margins contracted by** 4.2 **percent over the third quarter because supply chain disruption raised component costs faster than Aurora could** adjust **retail prices. This episode shows how exposed the company** is **to imported drive** units and batteries. Any e-bike entry **must therefore be paired with** a sourcing **strategy that reduces dependence on** a single Asian supplier.",
+      "matched_passage_highlighted": "**operating margins contracted by** four point two **percent over the third quarter because supply chain disruption raised component costs faster than aurora could** just **retail prices this episode shows how exposed the company** used **to imported drive** you nuts on batteries and the bike country **must therefore be paired with** the source and **strategy that reduces dependence on** the same collision supplier",
+      "shared_phrases": [
+        "percent over the third quarter because supply chain disruption raised component costs faster than Aurora could",
+        "retail prices. This episode shows how exposed the company",
+        "strategy that reduces dependence on",
+        "Operating margins contracted by",
+        "must therefore be paired with"
+      ],
+      "location": {
+        "query_page": 2,
+        "matched_timestamp": "00:00:00 - 00:00:22"
+      }
+    }
+  ],
+  "external_matches": [],
+  "peer_similarity_by_source": {
+    "pitch_01_reads_bravo_pdf.mp4": 23.3,
+    "submission_09_copy_of_bravo.docx": 100.0
+  },
+  "ai_evidence": {
+    "probability": 0.0481593831525198,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 273,
+      "burstiness_cv": 0.311,
+      "mattr": 0.917,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 2.198,
+      "contraction_per_100w": 0.366
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 4532,
+    "extractor": "pdfplumber",
+    "header_footer_lines_removed": 4,
+    "n_pages": 2,
+    "duration_s": null,
+    "n_sentences": 26,
+    "n_chunks": 4
+  },
+  "explanations": "100.0% of this document's original text overlaps other submissions - main sources: submission_09_copy_of_bravo.docx (100.0% of this document; DOCX), pitch_01_reads_bravo_pdf.mp4 (23.3% of this document; VIDEO). Match types: paraphrase, verbatim. Cross-modal overlaps (document <-> video) are listed under 'multimodal_matches'. 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 4.8% (heuristic-stylometry, confidence: low; sentence-length variation 0.311; 0.0 LLM-typical phrases/100 words; 0% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk HIGH (combined score 100.0/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

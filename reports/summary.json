@@ -1,0 +1,221 @@
+{
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  },
+  "elapsed_s": 17.7,
+  "documents": [
+    {
+      "document_id": "pitch_01_reads_bravo_pdf.mp4",
+      "modality": "video",
+      "status": "OK",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "risk": "HIGH",
+      "top_source": "submission_02_bravo_original.pdf"
+    },
+    {
+      "document_id": "pitch_02_original.mp4",
+      "modality": "video",
+      "status": "OK",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 0.0,
+      "risk": "LOW",
+      "top_source": null
+    },
+    {
+      "document_id": "pitch_03_reads_reference.mp4",
+      "modality": "video",
+      "status": "OK",
+      "peer": 0.0,
+      "external": 100.0,
+      "ai": 0.0,
+      "risk": "HIGH",
+      "top_source": null
+    },
+    {
+      "document_id": "pitch_04_silent.mp4",
+      "modality": "video",
+      "status": "SILENT",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "risk": "UNVERIFIABLE",
+      "top_source": null
+    },
+    {
+      "document_id": "pitch_05_no_audio_track.mp4",
+      "modality": "video",
+      "status": "NO_AUDIO_TRACK",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "risk": "UNVERIFIABLE",
+      "top_source": null
+    },
+    {
+      "document_id": "submission_01_alpha_original.pdf",
+      "modality": "pdf",
+      "status": "OK",
+      "peer": 9.8,
+      "external": 0.0,
+      "ai": 3.4,
+      "risk": "LOW",
+      "top_source": "submission_11_ai_generated.docx"
+    },
+    {
+      "document_id": "submission_02_bravo_original.pdf",
+      "modality": "pdf",
+      "status": "OK",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 4.8,
+      "risk": "HIGH",
+      "top_source": "submission_09_copy_of_bravo.docx"
+    },
+    {
+      "document_id": "submission_03_external_copy.pdf",
+      "modality": "pdf",
+      "status": "OK",
+      "peer": 0.0,
+      "external": 70.5,
+      "ai": 8.0,
+      "risk": "HIGH",
+      "top_source": null
+    },
+    {
+      "document_id": "submission_04_heavy_format_original.pdf",
+      "modality": "pdf",
+      "status": "OK",
+      "peer": 0.0,
+      "external": 0.0,
+      "ai": 3.5,
+      "risk": "LOW",
+      "top_source": null
+    },
+    {
+      "document_id": "submission_05_scanned_image_only.pdf",
+      "modality": "pdf",
+      "status": "NO_TEXT",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "risk": "UNVERIFIABLE",
+      "top_source": null
+    },
+    {
+      "document_id": "submission_06_empty.pdf",
+      "modality": "pdf",
+      "status": "EMPTY",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "risk": "UNVERIFIABLE",
+      "top_source": null
+    },
+    {
+      "document_id": "submission_07_charlie_original.docx",
+      "modality": "docx",
+      "status": "OK",
+      "peer": 64.3,
+      "external": 0.0,
+      "ai": 3.6,
+      "risk": "HIGH",
+      "top_source": "submission_08_charlie_paraphrase.docx"
+    },
+    {
+      "document_id": "submission_08_charlie_paraphrase.docx",
+      "modality": "docx",
+      "status": "OK",
+      "peer": 70.0,
+      "external": 0.0,
+      "ai": 3.6,
+      "risk": "HIGH",
+      "top_source": "submission_07_charlie_original.docx"
+    },
+    {
+      "document_id": "submission_09_copy_of_bravo.docx",
+      "modality": "docx",
+      "status": "OK",
+      "peer": 100.0,
+      "external": 0.0,
+      "ai": 4.8,
+      "risk": "HIGH",
+      "top_source": "submission_02_bravo_original.pdf"
+    },
+    {
+      "document_id": "submission_10_delta_original.docx",
+      "modality": "docx",
+      "status": "OK",
+      "peer": 2.6,
+      "external": 0.0,
+      "ai": 6.1,
+      "risk": "LOW",
+      "top_source": "submission_01_alpha_original.pdf"
+    },
+    {
+      "document_id": "submission_11_ai_generated.docx",
+      "modality": "docx",
+      "status": "OK",
+      "peer": 3.1,
+      "external": 0.0,
+      "ai": 99.3,
+      "risk": "MEDIUM",
+      "top_source": "submission_01_alpha_original.pdf"
+    },
+    {
+      "document_id": "submission_12_corrupt.docx",
+      "modality": "docx",
+      "status": "CORRUPT",
+      "peer": null,
+      "external": null,
+      "ai": null,
+      "risk": "UNVERIFIABLE",
+      "top_source": null
+    }
+  ],
+  "pairwise_overlap_percent": {
+    "pitch_01_reads_bravo_pdf.mp4": {
+      "submission_02_bravo_original.pdf": 100.0,
+      "submission_09_copy_of_bravo.docx": 100.0
+    },
+    "pitch_02_original.mp4": {},
+    "pitch_03_reads_reference.mp4": {},
+    "submission_01_alpha_original.pdf": {
+      "submission_10_delta_original.docx": 3.4,
+      "submission_11_ai_generated.docx": 6.4
+    },
+    "submission_02_bravo_original.pdf": {
+      "pitch_01_reads_bravo_pdf.mp4": 23.3,
+      "submission_09_copy_of_bravo.docx": 100.0
+    },
+    "submission_03_external_copy.pdf": {},
+    "submission_04_heavy_format_original.pdf": {},
+    "submission_07_charlie_original.docx": {
+      "submission_08_charlie_paraphrase.docx": 64.3
+    },
+    "submission_08_charlie_paraphrase.docx": {
+      "submission_07_charlie_original.docx": 70.0
+    },
+    "submission_09_copy_of_bravo.docx": {
+      "pitch_01_reads_bravo_pdf.mp4": 23.3,
+      "submission_02_bravo_original.pdf": 100.0
+    },
+    "submission_10_delta_original.docx": {
+      "submission_01_alpha_original.pdf": 2.6
+    },
+    "submission_11_ai_generated.docx": {
+      "submission_01_alpha_original.pdf": 3.1
+    }
+  }
+}

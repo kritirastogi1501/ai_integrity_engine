@@ -1,0 +1,111 @@
+{
+  "document_id": "pitch_01_reads_bravo_pdf.mp4",
+  "modality": "video",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "HIGH",
+  "combined_score": 100.0,
+  "scores": {
+    "peer_similarity_percentage": 100.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [
+    {
+      "matched_file": "submission_02_bravo_original.pdf",
+      "matched_modality": "pdf",
+      "match_type": "paraphrase",
+      "similarity_score": 0.683,
+      "max_sentence_similarity": 0.748,
+      "lexical_overlap": 0.375,
+      "n_sentences": 3,
+      "query_passage": "operating margins contracted by four point two percent over the third quarter because supply chain disruption raised component costs faster than aurora could just retail prices this episode shows how exposed the company used to imported drive you nuts on batteries and the bike country must therefore be paired with the source and strategy that reduces dependence on the same collision supplier",
+      "matched_passage": "Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier.",
+      "query_passage_highlighted": "**operating margins contracted by** four point two **percent over the third quarter because supply chain disruption raised component costs faster than aurora could** just **retail prices this episode shows how exposed the company** used **to imported drive** you nuts on batteries and the bike country **must therefore be paired with** the source and **strategy that reduces dependence on** the same collision supplier",
+      "matched_passage_highlighted": "**Operating margins contracted by** 4.2 **percent over the third quarter because supply chain disruption raised component costs faster than Aurora could** adjust **retail prices. This episode shows how exposed the company** is **to imported drive** units and batteries. Any e-bike entry **must therefore be paired with** a sourcing **strategy that reduces dependence on** a single Asian supplier.",
+      "shared_phrases": [
+        "percent over the third quarter because supply chain disruption raised component costs faster than aurora could",
+        "retail prices this episode shows how exposed the company",
+        "strategy that reduces dependence on",
+        "operating margins contracted by",
+        "must therefore be paired with"
+      ],
+      "location": {
+        "query_timestamp": "00:00:00 - 00:00:22",
+        "matched_page": 2
+      }
+    },
+    {
+      "matched_file": "submission_09_copy_of_bravo.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.683,
+      "max_sentence_similarity": 0.748,
+      "lexical_overlap": 0.375,
+      "n_sentences": 3,
+      "query_passage": "operating margins contracted by four point two percent over the third quarter because supply chain disruption raised component costs faster than aurora could just retail prices this episode shows how exposed the company used to imported drive you nuts on batteries and the bike country must therefore be paired with the source and strategy that reduces dependence on the same collision supplier",
+      "matched_passage": "Operating margins contracted by 4.2 percent over the third quarter because supply chain disruption raised component costs faster than Aurora could adjust retail prices. This episode shows how exposed the company is to imported drive units and batteries. Any e-bike entry must therefore be paired with a sourcing strategy that reduces dependence on a single Asian supplier.",
+      "query_passage_highlighted": "**operating margins contracted by** four point two **percent over the third quarter because supply chain disruption raised component costs faster than aurora could** just **retail prices this episode shows how exposed the company** used **to imported drive** you nuts on batteries and the bike country **must therefore be paired with** the source and **strategy that reduces dependence on** the same collision supplier",
+      "matched_passage_highlighted": "**Operating margins contracted by** 4.2 **percent over the third quarter because supply chain disruption raised component costs faster than Aurora could** adjust **retail prices. This episode shows how exposed the company** is **to imported drive** units and batteries. Any e-bike entry **must therefore be paired with** a sourcing **strategy that reduces dependence on** a single Asian supplier.",
+      "shared_phrases": [
+        "percent over the third quarter because supply chain disruption raised component costs faster than aurora could",
+        "retail prices this episode shows how exposed the company",
+        "strategy that reduces dependence on",
+        "operating margins contracted by",
+        "must therefore be paired with"
+      ],
+      "location": {
+        "query_timestamp": "00:00:00 - 00:00:22",
+        "matched_page": 1,
+        "note": "matched DOCX page is estimated (~450 words/page; no fixed pagination)"
+      }
+    }
+  ],
+  "external_matches": [],
+  "peer_similarity_by_source": {
+    "submission_02_bravo_original.pdf": 100.0,
+    "submission_09_copy_of_bravo.docx": 100.0
+  },
+  "ai_evidence": {
+    "probability": 0.0,
+    "confidence": "insufficient_text",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 62,
+      "burstiness_cv": 0.0,
+      "mattr": 0.9299999999999999,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 0.0,
+      "contraction_per_100w": 0.0
+    }
+  },
+  "template_content_discounted": {
+    "words": 0,
+    "sentences": 0,
+    "examples": []
+  },
+  "meta": {
+    "size_bytes": 226136,
+    "asr_backend": "pocketsphinx",
+    "transcript": "operating margins contracted by four point two percent over the third quarter because supply chain disruption raised component costs faster than aurora could just retail prices this episode shows how exposed the company used to imported drive you nuts on batteries and the bike country must therefore be paired with the source and strategy that reduces dependence on the same collision supplier",
+    "n_pages": null,
+    "duration_s": 22.156,
+    "n_sentences": 3,
+    "n_chunks": 1
+  },
+  "explanations": "100.0% of this document's original text overlaps other submissions - main sources: submission_02_bravo_original.pdf (100.0% of this document; PDF), submission_09_copy_of_bravo.docx (100.0% of this document; DOCX). Match types: paraphrase. Cross-modal overlaps (document <-> video) are listed under 'multimodal_matches'. AI-likelihood not assessed (text too short). Overall risk HIGH (combined score 100.0/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

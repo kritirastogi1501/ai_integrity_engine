@@ -1,0 +1,31 @@
+{
+  "document_id": "submission_12_corrupt.docx",
+  "modality": "docx",
+  "status": "CORRUPT",
+  "warnings": [
+    "DOCX unreadable: PackageNotFoundError: Package not found at './sample_submissions/submission_12_corrupt.docx'"
+  ],
+  "total_integrity_risk": "UNVERIFIABLE",
+  "combined_score": null,
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "File not analysed (CORRUPT): DOCX unreadable: PackageNotFoundError: Package not found at './sample_submissions/submission_12_corrupt.docx'. Flagged for manual review; the rest of the batch was unaffected.",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

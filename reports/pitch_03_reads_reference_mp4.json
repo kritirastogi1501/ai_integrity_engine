@@ -1,0 +1,81 @@
+{
+  "document_id": "pitch_03_reads_reference.mp4",
+  "modality": "video",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "HIGH",
+  "combined_score": 100.0,
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 100.0,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "matched_file": "porters_five_forces.txt",
+      "matched_modality": "reference",
+      "match_type": "paraphrase",
+      "similarity_score": 0.746,
+      "max_sentence_similarity": 0.821,
+      "lexical_overlap": 0.639,
+      "n_sentences": 3,
+      "query_passage": "orders five forces is a framework for an alice in the competitive intensity of an industry that examines the threat of new entrants the bargaining power of suppliers the bargaining power of buyers the threat of substitute products and the rivalry i'm an existing competitors",
+      "matched_passage": "Porter's five forces is a framework for analysing the competitive intensity of an industry. It examines the threat of new entrants, the bargaining power of suppliers, the bargaining power of buyers, the threat of substitute products and the rivalry among existing competitors.",
+      "query_passage_highlighted": "orders **five forces is a framework for** an alice in **the competitive intensity of an industry** that **examines the threat of new entrants the bargaining power of suppliers the bargaining power of buyers the threat of substitute products and the rivalry** i'm an existing competitors",
+      "matched_passage_highlighted": "Porter's **five forces is a framework for** analysing **the competitive intensity of an industry.** It **examines the threat of new entrants, the bargaining power of suppliers, the bargaining power of buyers, the threat of substitute products and the rivalry** among existing competitors.",
+      "shared_phrases": [
+        "examines the threat of new entrants the bargaining power of suppliers the bargaining power of buyers the threat of substitute products and the rivalry",
+        "the competitive intensity of an industry",
+        "five forces is a framework for"
+      ],
+      "location": {
+        "query_timestamp": "00:00:00 - 00:00:16",
+        "matched_page": 1
+      }
+    }
+  ],
+  "peer_similarity_by_source": {},
+  "ai_evidence": {
+    "probability": 0.0,
+    "confidence": "insufficient_text",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 45,
+      "burstiness_cv": 0.0,
+      "mattr": 0.6888888888888889,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 1.0,
+      "contraction_per_100w": 1.0
+    }
+  },
+  "template_content_discounted": {
+    "words": 0,
+    "sentences": 0,
+    "examples": []
+  },
+  "meta": {
+    "size_bytes": 158949,
+    "asr_backend": "pocketsphinx",
+    "transcript": "orders five forces is a framework for an alice in the competitive intensity of an industry that examines the threat of new entrants the bargaining power of suppliers the bargaining power of buyers the threat of substitute products and the rivalry i'm an existing competitors",
+    "n_pages": null,
+    "duration_s": 15.933,
+    "n_sentences": 3,
+    "n_chunks": 1
+  },
+  "explanations": "No passages matched any other submission above the similarity threshold. 100.0% overlaps the external reference knowledge base (porters_five_forces.txt). AI-likelihood not assessed (text too short). Overall risk HIGH (combined score 100.0/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

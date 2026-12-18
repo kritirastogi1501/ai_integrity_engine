@@ -1,0 +1,58 @@
+{
+  "document_id": "pitch_02_original.mp4",
+  "modality": "video",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "LOW",
+  "combined_score": 0.0,
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 0.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "peer_similarity_by_source": {},
+  "ai_evidence": {
+    "probability": 0.0,
+    "confidence": "insufficient_text",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 51,
+      "burstiness_cv": 0.0,
+      "mattr": 0.84,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.0,
+      "first_person_per_100w": 3.0,
+      "contraction_per_100w": 0.0
+    }
+  },
+  "template_content_discounted": {
+    "words": 0,
+    "sentences": 0,
+    "examples": []
+  },
+  "meta": {
+    "size_bytes": 195891,
+    "asr_backend": "pocketsphinx",
+    "transcript": "hi everyone power that focuses on the t or experience we found that technicians of independent bike shop spent nearly forty minutes diagnosing the single electrical fault the day we propose a diagnostic tablet that gets us to ten minutes and the certification bad drug dealers can advertise to their customers",
+    "n_pages": null,
+    "duration_s": 19.451,
+    "n_sentences": 3,
+    "n_chunks": 1
+  },
+  "explanations": "No passages matched any other submission above the similarity threshold. AI-likelihood not assessed (text too short). Overall risk LOW (combined score 0.0/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

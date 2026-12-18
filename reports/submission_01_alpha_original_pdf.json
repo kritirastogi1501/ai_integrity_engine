@@ -1,0 +1,113 @@
+{
+  "document_id": "submission_01_alpha_original.pdf",
+  "modality": "pdf",
+  "status": "OK",
+  "warnings": [],
+  "total_integrity_risk": "LOW",
+  "combined_score": 11.3,
+  "scores": {
+    "peer_similarity_percentage": 9.8,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 3.4
+  },
+  "peer_matches": [
+    {
+      "matched_file": "submission_11_ai_generated.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.536,
+      "max_sentence_similarity": 0.536,
+      "lexical_overlap": 0.0,
+      "n_sentences": 1,
+      "query_passage": "We therefore treat the segment as attractive in size, but only moderately attractive for Aurora's specific position.",
+      "matched_passage": "Therefore, the market can be considered highly attractive.",
+      "query_passage_highlighted": "We therefore treat the segment as attractive in size, but only moderately attractive for Aurora's specific position.",
+      "matched_passage_highlighted": "Therefore, the market can be considered highly attractive.",
+      "shared_phrases": [],
+      "location": {
+        "query_page": 2,
+        "matched_page": 1,
+        "note": "matched DOCX page is estimated (~450 words/page; no fixed pagination)"
+      }
+    },
+    {
+      "matched_file": "submission_10_delta_original.docx",
+      "matched_modality": "docx",
+      "match_type": "paraphrase",
+      "similarity_score": 0.445,
+      "max_sentence_similarity": 0.445,
+      "lexical_overlap": 0.0,
+      "n_sentences": 1,
+      "query_passage": "We recommend a partnership rather than building or acquiring.",
+      "matched_passage": "We therefore recommend a staged build.",
+      "query_passage_highlighted": "We recommend a partnership rather than building or acquiring.",
+      "matched_passage_highlighted": "We therefore recommend a staged build.",
+      "shared_phrases": [],
+      "location": {
+        "query_page": 2,
+        "matched_page": 1,
+        "note": "matched DOCX page is estimated (~450 words/page; no fixed pagination)"
+      }
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "peer_similarity_by_source": {
+    "submission_10_delta_original.docx": 3.4,
+    "submission_11_ai_generated.docx": 6.4
+  },
+  "ai_evidence": {
+    "probability": 0.03398437178427911,
+    "confidence": "low",
+    "detector": "heuristic-stylometry",
+    "features": {
+      "n_words": 295,
+      "burstiness_cv": 0.431,
+      "mattr": 0.874,
+      "llm_phrase_per_100w": 0.0,
+      "transition_start_ratio": 0.062,
+      "first_person_per_100w": 1.017,
+      "contraction_per_100w": 1.695
+    }
+  },
+  "template_content_discounted": {
+    "words": 150,
+    "sentences": 7,
+    "examples": [
+      {
+        "text": "Aurora Cycles is a mid-sized European bicycle manufacturer with annual revenue of 180 million euros, 62 percent of which comes from premium road and gravel bikes.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Management is considering a 40 million euro investment to enter the electric bicycle (e-bike) market over the next three years.",
+        "shared_by_docs": 9
+      },
+      {
+        "text": "Participants must (1) assess the attractiveness of the e-bike segment, (2) evaluate Aurora's capabilities relative to competitors, (3) recommend whether to build, partner or acquire, and (4) outline key risks and a phased implementation plan.",
+        "shared_by_docs": 9
+      }
+    ]
+  },
+  "meta": {
+    "size_bytes": 4626,
+    "extractor": "pdfplumber",
+    "header_footer_lines_removed": 4,
+    "n_pages": 2,
+    "duration_s": null,
+    "n_sentences": 28,
+    "n_chunks": 5
+  },
+  "explanations": "9.8% of this document's original text overlaps other submissions - main sources: submission_11_ai_generated.docx (6.4% of this document; DOCX), submission_10_delta_original.docx (3.4% of this document; DOCX). Match types: paraphrase. Cross-modal overlaps (document <-> video) are listed under 'multimodal_matches'. 150 words of shared template/boilerplate (e.g. the case prompt) were excluded from scoring, so they do not count as copying. AI-generated likelihood 3.4% (heuristic-stylometry, confidence: low; sentence-length variation 0.431; 0.0 LLM-typical phrases/100 words; 6% sentences open with a stock transition). This is a probabilistic indicator, not proof. Overall risk LOW (combined score 11.3/100).",
+  "engine": {
+    "version": "1.0.0",
+    "embedder": "glove (glove-wiki-gigaword-100.gz+lex(alpha=0.65))",
+    "vector_index": "faiss-flat-ip",
+    "asr": "pocketsphinx",
+    "ai_detector": "heuristic-stylometry",
+    "reference_documents": 6,
+    "sentence_threshold": 0.42,
+    "candidate_threshold": 0.25,
+    "chunk_tokens": 120,
+    "chunk_overlap": 20
+  }
+}

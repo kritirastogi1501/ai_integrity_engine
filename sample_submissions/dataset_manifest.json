@@ -1,0 +1,29 @@
+{
+  "description": "Ground truth for the synthetic Aurora Cycles case-competition dataset. All text is synthetic/original (no real student data). Template header = the shared case prompt present in every PDF/DOCX answer (must be discounted, Scenario 4).",
+  "case_prompt_in_docs": ["submission_01_alpha_original.pdf", "submission_02_bravo_original.pdf", "submission_03_external_copy.pdf", "submission_04_heavy_format_original.pdf", "submission_07_charlie_original.docx", "submission_08_charlie_paraphrase.docx", "submission_09_copy_of_bravo.docx", "submission_10_delta_original.docx", "submission_11_ai_generated.docx"],
+  "files": {
+    "submission_01_alpha_original.pdf":          {"role": "original", "expected_status": "OK", "expected_risk": "LOW", "ai_generated": false},
+    "submission_02_bravo_original.pdf":          {"role": "original; SOURCE of exact copy (docx) and of the spoken paragraph (mp4)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false},
+    "submission_03_external_copy.pdf":           {"role": "copies 2 paragraphs from reference corpus (web plagiarism)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false, "external_sources": ["vertical_integration.txt", "electric_bicycle_market.txt"]},
+    "submission_04_heavy_format_original.pdf":   {"role": "original; two-column layout, table, running header/footer (extraction stress test)", "expected_status": "OK", "expected_risk": "LOW", "ai_generated": false},
+    "submission_05_scanned_image_only.pdf":      {"role": "degraded: image-only PDF, no text layer", "expected_status": "NO_TEXT", "expected_risk": "UNVERIFIABLE"},
+    "submission_06_empty.pdf":                   {"role": "degraded: zero-byte file", "expected_status": "EMPTY", "expected_risk": "UNVERIFIABLE"},
+    "submission_07_charlie_original.docx":       {"role": "original; SOURCE of the paraphrase", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false},
+    "submission_08_charlie_paraphrase.docx":     {"role": "synonym-level paraphrase of submission_07 (low lexical, high semantic overlap)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false},
+    "submission_09_copy_of_bravo.docx":          {"role": "exact copy of submission_02 body (different format and team name)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false},
+    "submission_10_delta_original.docx":         {"role": "original", "expected_status": "OK", "expected_risk": "LOW", "ai_generated": false},
+    "submission_11_ai_generated.docx":           {"role": "LLM-generated answer; no copying -> AI evidence only", "expected_status": "OK", "expected_risk": "MEDIUM", "ai_generated": true},
+    "submission_12_corrupt.docx":                {"role": "degraded: corrupt DOCX (random bytes)", "expected_status": "CORRUPT", "expected_risk": "UNVERIFIABLE"},
+    "pitch_01_reads_bravo_pdf.mp4":              {"role": "speaker reads paragraph 2 of submission_02 aloud (cross-modal copy)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false, "expected_location": {"matched_file": "submission_02_bravo_original.pdf", "matched_page": 2}},
+    "pitch_02_original.mp4":                     {"role": "original speech", "expected_status": "OK", "expected_risk": "LOW", "ai_generated": false},
+    "pitch_03_reads_reference.mp4":              {"role": "reads reference-corpus article aloud (external + spoken)", "expected_status": "OK", "expected_risk": "HIGH", "ai_generated": false, "external_sources": ["porters_five_forces.txt"]},
+    "pitch_04_silent.mp4":                       {"role": "degraded: audio track present but silent", "expected_status": "SILENT", "expected_risk": "UNVERIFIABLE"},
+    "pitch_05_no_audio_track.mp4":               {"role": "degraded: video without any audio stream", "expected_status": "NO_AUDIO_TRACK", "expected_risk": "UNVERIFIABLE"}
+  },
+  "peer_relations": [
+    {"a": "submission_02_bravo_original.pdf", "b": "submission_09_copy_of_bravo.docx", "type": "exact_copy"},
+    {"a": "submission_07_charlie_original.docx", "b": "submission_08_charlie_paraphrase.docx", "type": "paraphrase"},
+    {"a": "pitch_01_reads_bravo_pdf.mp4", "b": "submission_02_bravo_original.pdf", "type": "cross_modal"},
+    {"a": "pitch_01_reads_bravo_pdf.mp4", "b": "submission_09_copy_of_bravo.docx", "type": "cross_modal"}
+  ]
+}
