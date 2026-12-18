@@ -140,6 +140,3 @@ planning estimates, not measurements from this prototype.*
 No OCR (scanned PDFs flagged), English only, no direction-of-copying inference, AI score is advisory, reference KB is small, sentence thresholds need per-embedder calibration, and the
 shipped evaluation is small/synthetic (see `EVALUATION.md`).
 
-## AI-assistance disclosure
-This project (code, synthetic dataset text, documentation) was produced with the assistance of **Claude (Anthropic)**, an AI assistant, then executed, tested and iterated on (including fixing bugs surfaced by
-tests and by inspecting reports). The author is responsible for understanding and being able to explain every design decision and line during a technical interview.
